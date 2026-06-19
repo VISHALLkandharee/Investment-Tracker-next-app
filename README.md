@@ -16,11 +16,11 @@ Quick highlights
 Screenshots & quick demo
 (Images below are referenced from the main branch's assets so they'll render in this branch preview.)
 
-![Dashboard (local/dev view) — image 5](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-5.png)
+![Dashboard (local/dev view)](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/Screenshot%20(318).png)
 
-![Dashboard — homepage and summary metrics — image 6](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-6.png)
+![Dashboard — homepage and summary metrics](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/Screenshot%20(319).png)
 
-![Portfolio view — investments list and P/L — image 7](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-7.png)
+![Portfolio view — investments list and P/L](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/Screenshot%20(320).png)
 
 Why this project matters (for employers)
 - Demonstrates full-stack skills: frontend UX, server-side logic, and BaaS integration.
@@ -65,7 +65,7 @@ Implemented features (what to highlight in interviews / resume)
 Suggested README improvements (optional, I can add)
 - Add a Vercel deploy badge at the top
 - Add the Loom demo as an embedded link near the top for recruiter quick view
-- Add a short “My role & impact” section with 3 resume-style bullets
+- Add a short "My role & impact" section with 3 resume-style bullets
 
 Checklist (what to verify before merging)
 - [ ] Images render correctly in README preview
