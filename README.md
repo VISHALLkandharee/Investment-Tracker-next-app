@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Investment Tracker — Live Portfolio & Market Dashboard
 
-## Getting Started
+Live demo: https://investment-tracker-next-app.vercel.app/dashboard  
+Demo video: https://www.loom.com/share/6e04f3ca049c49228f9ea88526eea05f  
+Contact: vishall.kandharee@gmail.com
 
-First, run the development server:
+One-line summary
+A production-style Next.js + Supabase app that aggregates live market data and user portfolios into a real-time dashboard with authentication, persistent storage, and analytics.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Quick highlights
+- Next.js (App Router) + TypeScript
+- Supabase for auth & persistence
+- Live market data integration and charts
+- Deployed on Vercel (link above)
+
+Screenshots & quick demo
+(Images below are referenced from the main branch's assets so they'll render in this branch preview.)
+
+![Dashboard (local/dev view) — image 5](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-5.png)
+
+![Dashboard — homepage and summary metrics — image 6](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-6.png)
+
+![Portfolio view — investments list and P/L — image 7](https://raw.githubusercontent.com/VISHALLkandharee/Investment-Tracker-next-app/main/assets/inv-7.png)
+
+Why this project matters (for employers)
+- Demonstrates full-stack skills: frontend UX, server-side logic, and BaaS integration.
+- Shows production thinking: deployment, environment configuration, and a UX-focused dashboard.
+- Interview talking points: realtime updates, auth & session flows, persistence patterns, data normalization and rate-limiting.
+
+Quick start (5–10 minutes)
+1. Clone:
+   git clone https://github.com/VISHALLkandharee/Investment-Tracker-next-app.git
+   cd Investment-Tracker-next-app
+2. Install & run:
+   npm install
+   cp .env.local.example .env.local   # or create .env.local with values below
+   npm run dev
+3. Open http://localhost:3000 or visit the live demo: https://investment-tracker-next-app.vercel.app/dashboard
+
+Environment variables (examples)
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://your-supabase-url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_service_role_key  # keep secret
+NEXT_PUBLIC_MARKET_API_URL=https://market-api.example.com
+NEXTAUTH_SECRET=your_nextauth_secret
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Project structure (high level)
+Investment-Tracker-next-app/
+├── app/                  # Next.js App Router pages & layouts
+├── components/           # UI and chart components
+├── lib/                  # API clients & supabase helpers
+├── public/ or assets/    # static images and screenshots
+├── package.json
+└── README.md
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Implemented features (what to highlight in interviews / resume)
+- Auth and session management (Supabase/NextAuth)
+- Persistent portfolio storage and CRUD for portfolios & investments
+- Live market price feed and portfolio valuation
+- Portfolio analytics: total value, P&L, allocation breakdown
+- Deployed on Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Suggested README improvements (optional, I can add)
+- Add a Vercel deploy badge at the top
+- Add the Loom demo as an embedded link near the top for recruiter quick view
+- Add a short “My role & impact” section with 3 resume-style bullets
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Checklist (what to verify before merging)
+- [ ] Images render correctly in README preview
+- [ ] Demo link and Loom link open correctly
+- [ ] Contact email correct
+- [ ] No secrets in README
